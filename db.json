@@ -29,26 +29,6 @@
       "note": "С кака",
       "createdAt": "2026-11-14T20:35:03.327Z",
       "id": "f3X_FgGE9bM"
-    },
-    {
-      "movieId": 1503762,
-      "movieTitle": "Sense and Sensibility",
-      "posterPath": "/czsyPHosFNbh4PPqXfqWu1aBXnA.jpg",
-      "cocktailName": "buck's fizz",
-      "moodId": "romantic",
-      "note": "",
-      "createdAt": "2026-11-16T21:39:03.694Z",
-      "id": "eL7FDnz8Pjk"
-    },
-    {
-      "movieId": 1571955,
-      "movieTitle": "Collision Course",
-      "posterPath": "/s2eAK0uiODjlNUSIiOBwdp3at2u.jpg",
-      "cocktailName": "farnell",
-      "moodId": "sad",
-      "note": "",
-      "createdAt": "2026-11-16T21:57:50.148Z",
-      "id": "xvwTKz9R-jU"
     }
   ],
   "moods": [
@@ -173,18 +153,6 @@
       "id": "gc-HXMtNHAQ"
     },
     {
-      "moodId": "sad",
-      "note": "",
-      "createdAt": "2026-11-16T21:54:06.263Z",
-      "id": "1Tge_Qwjumo"
-    },
-    {
-      "moodId": "sad",
-      "note": "",
-      "createdAt": "2026-11-16T21:57:46.892Z",
-      "id": "9-7f5kRccAE"
-    },
-    {
       "moodId": "thrilled",
       "note": "",
       "createdAt": "2026-11-17T13:30:28.078Z",
@@ -197,88 +165,16 @@
       "id": "PkSctSbpS4c"
     },
     {
-      "moodId": "thrilled",
-      "note": "",
-      "createdAt": "2026-11-17T13:36:41.069Z",
-      "id": "C4ckskq_I4s"
-    },
-    {
-      "moodId": "thrilled",
-      "note": "",
-      "createdAt": "2026-11-17T13:41:00.973Z",
-      "id": "Ck_jvKLXDOA"
-    },
-    {
       "moodId": "romantic",
       "note": "",
       "createdAt": "2026-11-17T13:41:43.852Z",
       "id": "-VMSOUB5O_M"
     },
     {
-      "moodId": "sad",
-      "note": "",
-      "createdAt": "2026-11-17T13:47:20.671Z",
-      "id": "0tg_kxrlwd0"
-    },
-    {
-      "moodId": "relaxed",
-      "note": "",
-      "createdAt": "2026-11-17T13:49:03.607Z",
-      "id": "fUdalpxaVDg"
-    },
-    {
-      "moodId": "relaxed",
-      "note": "",
-      "createdAt": "2026-11-17T13:52:45.108Z",
-      "id": "GBc1zNSpvIs"
-    },
-    {
       "moodId": "relaxed",
       "note": "",
       "createdAt": "2026-11-17T13:54:27.226Z",
       "id": "4LRl3nfMX_E"
-    },
-    {
-      "moodId": "relaxed",
-      "note": "",
-      "createdAt": "2026-11-17T13:58:14.019Z",
-      "id": "QA6rkMEmom0"
-    },
-    {
-      "moodId": "relaxed",
-      "note": "",
-      "createdAt": "2026-11-17T14:06:42.132Z",
-      "id": "xhW51E0rSDw"
-    },
-    {
-      "moodId": "happy",
-      "note": "",
-      "createdAt": "2026-11-17T14:07:31.520Z",
-      "id": "q3wvze0E3d0"
-    },
-    {
-      "moodId": "relaxed",
-      "note": "",
-      "createdAt": "2026-11-17T14:14:27.581Z",
-      "id": "sQRIQY5ki1Y"
-    },
-    {
-      "moodId": "happy",
-      "note": "",
-      "createdAt": "2026-11-17T14:14:43.263Z",
-      "id": "m7AnNtwluT4"
-    },
-    {
-      "moodId": "sad",
-      "note": "",
-      "createdAt": "2026-11-17T14:21:47.754Z",
-      "id": "FzNGJzOvlak"
-    },
-    {
-      "moodId": "sad",
-      "note": "",
-      "createdAt": "2026-11-17T14:28:49.294Z",
-      "id": "H2SPYexuffw"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

@@ -12,13 +12,14 @@ import ArrowBackIcon from "@mui/icons-material/ArrowBack";
 import LocalBarIcon from "@mui/icons-material/LocalBar";
 import FiberManualRecordIcon from "@mui/icons-material/FiberManualRecord";
 import { useGetCocktailByName } from "../hooks/useGetCocktailByName";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Switch from "@mui/material/Switch";
 import FormControlLabel from "@mui/material/FormControlLabel";
 import Chip from "@mui/material/Chip";
 import { toMocktailIngredients } from "../utils/mocktail";
 import ErrorState from "../components/ErrorState";
 import CocktailPhoto from "../components/CocktailPhoto";
+import { rainConfetti } from "../utils/confetti";
 
 function CocktailPage() {
   const { name } = useParams();
@@ -40,6 +41,13 @@ function CocktailPage() {
       Back
     </Button>
   );
+
+  const cocktailName = cocktail?.name;
+
+  useEffect(() => {
+    if (!cocktailName) return;
+    return rainConfetti();
+  }, [cocktailName]);
 
   if (isLoading) {
     return (
