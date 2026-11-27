@@ -1,7 +1,6 @@
 import confetti from "canvas-confetti";
 
 const COLORS = ["#a63ab2", "#d9a441", "#3033ed", "#e5989b"];
-//["#b23a5b", "#d9a441", "#f3e9dc", "#e5989b"];
 
 export const rainConfetti = (duration = 1500) => {
   const end = Date.now() + duration;
